@@ -1,0 +1,74 @@
+.deliver__title{
+    font-family: cursive;
+font-weight: 700;
+font-size: 48px;
+line-height: 48px;
+letter-spacing: 0px;
+text-align: center;
+color: white;
+ span{
+    color: #79C8C7;
+
+ }
+ margin-bottom: 56px;
+}
+.deliver__wrap-card{
+    width: 355px;
+    height: 300px;
+    text-align: center;
+    background-image: url('/image/“.svg');
+    background-repeat: no-repeat;
+    background-position: top center;
+    padding-top: 40px;
+}
+.deliver__wrap-card p{
+    font-family: cursive;
+    color: white;
+font-weight: 500;
+font-size: 14px;
+line-height: 25px;
+letter-spacing: 0px;
+text-align: center;
+margin-bottom: 24px;
+
+}
+.deliver__wrap-card strong{
+    font-family: cursive;
+font-weight: 700;
+font-size: 18px;
+display: block;
+line-height: 28px;
+letter-spacing: 0px;
+text-align: center;
+color: #79C8C7;
+}
+.deliver__wrap-card i{
+    font-family: cursive;
+    color: white;
+font-weight: 500;
+font-size: 13px;
+line-height: 18px;
+letter-spacing: 0px;
+text-align: center;
+margin-bottom: 32px;
+
+}
+.deliver__wrap-card img{
+    width: 62px;
+    height: 62px;
+    margin-top: 32px;
+}
+.deliver__wrapper{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.deliver{
+    width: 100%;
+    background-color: #004047;
+    padding-top: 140px;
+    background-image: url('/image/icon-top-left.svg') , url('/image/foter-top.svg');
+    background-repeat: no-repeat;
+    background-position: top left, bottom right;
+    height: 745px;
+}

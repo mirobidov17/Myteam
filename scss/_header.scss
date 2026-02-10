@@ -1,0 +1,32 @@
+.header{
+    @include Display($space:space-between, $gap:0px, $item:center);
+    display: flex;
+    margin-top: 82px;
+    margin-bottom: 140px;
+}
+.navbar a{
+    font-family: cursive;
+    color: white;
+font-weight: 500;
+font-size: 18px;
+line-height: 28px;
+letter-spacing: 1px;
+margin-left: 30px;
+
+}
+.navbar{
+    margin-right: 550px;
+}
+.header__btn{
+    padding: 9px 33px 11px 32px;
+    border: 2px solid white;
+    border-radius: 30px;
+    background-color: transparent;
+    color: white;
+    font-family: cursive;
+font-weight: 500;
+font-size: 18px;
+line-height: 28px;
+letter-spacing: 0px;
+
+}

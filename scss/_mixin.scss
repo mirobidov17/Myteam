@@ -1,0 +1,7 @@
+@mixin Display($space, $gap, $item){
+    display: flex;
+    justify-content: $space ;
+    gap: $gap ;
+    align-items: $item;
+
+}

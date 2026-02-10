@@ -1,0 +1,56 @@
+.hero{
+    width: 100%;
+    height: 684px;
+    background-color: #012F34;
+    background-image: url('/image/shadow-png.png');
+    background-repeat: no-repeat;
+    background-position: right bottom ;
+   
+}
+.hero__left-wrap h3{
+           font-family: cursive;
+font-weight: 700;
+font-size: 48px;
+line-height: 48px;
+letter-spacing: 0px;
+color: white;
+margin-top: 54px;
+
+}
+.hero__line-card li h3{
+    font-family: cursive;
+font-weight: 700;
+font-size: 18px;
+line-height: 28px;
+letter-spacing: 0px;
+color: #F67E7E;
+margin-bottom: 16px;
+}
+.hero__line-card li p{
+    font-family: cursive;
+font-weight: 600;
+font-size: 15px;
+line-height: 25px;
+letter-spacing: 0px;
+opacity: 80%;
+color: white    ;
+
+}
+.hero__line-card{
+    display: flex;
+    gap: 23px;
+    margin-bottom: 32px;
+}
+.hero__line-card img{
+    width: 72px;
+    height: 72px;
+}
+.hero__section{
+    display: flex;
+    gap: 125px;
+    align-items: start;
+    padding-top: 140px;
+}
+.hero__right-wrap{
+    margin-top: 58px;
+}
